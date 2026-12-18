@@ -5,7 +5,7 @@ permissions:
   contents: read
 jobs:
   hello:
-    runs-on: ubuntu-latest
+    run-on: ubuntu-latest
     steps:
       - name: say hello
         run: echo "hello gagai"
