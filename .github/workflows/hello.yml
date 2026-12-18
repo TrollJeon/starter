@@ -1,0 +1,11 @@
+name: hello actions
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  hello:
+    run-on: ubuntu-latest
+    steps:
+      - name: say hello
+        run: echo "hello gagai"
